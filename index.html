@@ -6,34 +6,51 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>트립모두 - 기업/단체 여행 전문 플랫폼</title>
     <meta name="description" content="공공기관, 기업, 협회/단체를 위한 프리미엄 그룹 여행 솔루션, 트립모두입니다.">
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="canonical" href="https://tripmodu.kr/">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ko_KR">
+    <meta property="og:site_name" content="트립모두">
+    <meta property="og:title" content="트립모두 - 기업·단체여행 맞춤 견적">
+    <meta property="og:description" content="기업 워크숍, 공공기관 연수, 가족 단체여행까지 인원과 예산에 맞춰 설계합니다.">
+    <meta property="og:url" content="https://tripmodu.kr/">
+    <meta property="og:image" content="https://tripmodu.kr/media/hero-share.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="제주 조함해안도로와 바다를 위에서 바라본 풍경">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="stylesheet" href="css/style.css?v=20261208">
 </head>
 
 <body>
     <header>
         <div class="container">
-            <nav>
+            <nav aria-label="주 메뉴">
                 <a href="/" class="logo">TripModu</a>
-                <ul class="nav-links">
+                <button class="nav-toggle" type="button" aria-controls="site-menu" aria-expanded="false" hidden>메뉴</button>
+                <ul id="site-menu" class="nav-links">
                     <li><a href="#about">서비스 소개</a></li>
                     <li><a href="#features">특장점</a></li>
+                    <li><a href="#itineraries">일정 예시</a></li>
                     <li><a href="/posts/">단체여행 칼럼</a></li>
-                    <li><a href="#inquiry">견적 문의</a></li>
                 </ul>
-                <a href="#inquiry" class="btn btn-primary">문의하기</a>
+                <a href="#inquiry" class="btn btn-primary nav-inquiry">문의하기</a>
             </nav>
         </div>
     </header>
 
     <section class="hero">
+        <!-- 제주 조함해안도로 드론 촬영: YounStudios / Pixabay (https://pixabay.com/videos/jeju-island-south-korea-339975/) -->
+        <video id="hero-video" class="hero-video" data-src="media/hero-coast.mp4"
+            muted loop playsinline preload="none" aria-hidden="true"></video>
         <div class="container hero-content">
             <h1>함께 떠나는 여행의<br>새로운 기준, 트립모두</h1>
             <p>공공기관, 기업, 단체를 위한 맞춤형 그룹 여행 솔루션을 제공합니다.<br>복잡한 준비는 저희에게 맡기시고, 여행의 즐거움만 가져가세요.</p>
             <a href="#inquiry" class="btn btn-primary">무료 견적 받기</a>
         </div>
+        <button class="hero-video-toggle" type="button" aria-controls="hero-video" hidden>배경 영상 재생</button>
     </section>
 
-    <section id="about" class="about">
+    <section id="about" class="about" tabindex="-1">
         <div class="container">
             <h2 class="section-title">누구를 위한 서비스인가요?</h2>
             <p class="section-subtitle">트립모두는 그룹 여행에 최적화된 전문 서비스를 제공합니다.</p>
@@ -62,7 +79,7 @@
         </div>
     </section>
 
-    <section id="features" class="features">
+    <section id="features" class="features" tabindex="-1">
         <div class="container">
             <h2 class="section-title">트립모두만의 특별함</h2>
             <p class="section-subtitle">단체여행 전문가들이 만드는 차별화된 서비스를 경험하세요.</p>
@@ -112,26 +129,50 @@
         </div>
     </section>
 
-    <section id="inquiry" class="inquiry">
+    <section id="itineraries" class="itineraries" tabindex="-1">
+        <div class="container">
+            <h2 class="section-title">단체여행 일정 예시</h2>
+            <p class="section-subtitle">우리 단체에 맞는 일정과 준비 항목을 살펴보세요.</p>
+            <div class="feature-grid">
+                <article class="feature-card">
+                    <h3>부산·경주 기업 워크숍</h3>
+                    <p class="itinerary-meta">40인 · 2박 3일</p>
+                    <p>팀빌딩과 문화 탐방을 묶은 일정입니다. 숙소, 전세버스, 단체 식사와 세미나 공간을 함께 검토할 수 있습니다.</p>
+                    <a href="/posts/busan-gyeongju-workshop-40p-schedule/">기업 워크숍 일정표 보기 <span aria-hidden="true">→</span></a>
+                </article>
+                <article class="feature-card">
+                    <h3>충청·전라 공공기관 연수</h3>
+                    <p class="itinerary-meta">100인 이상 · 1박 2일 또는 2박 3일</p>
+                    <p>태안·보령의 생태 탐방이나 여수·순천의 현장 견학을 중심으로 구성한 일정입니다. 단체 이동, 안전관리와 정산 서류를 함께 살펴볼 수 있습니다.</p>
+                    <a href="/posts/public-union-healing-workshop-guide/">공공기관 연수 코스 보기 <span aria-hidden="true">→</span></a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="inquiry" class="inquiry" tabindex="-1">
         <div class="container">
             <h2 class="section-title">여행 문의하기</h2>
-            <p class="section-subtitle">여행 계획이 있으신가요? 지금 바로 문의주세요.</p>
-            <form class="inquiry-form">
+            <div class="inquiry-contact">
+                <a href="tel:15338054" class="inquiry-phone">전화 상담 1533-8054</a>
+                <p>평일 10:00–17:00 · 점심시간 12:00–13:00</p>
+            </div>
+            <form class="inquiry-form" method="post">
                 <div class="form-group">
                     <label for="org-name">단체/기업명</label>
-                    <input type="text" id="org-name" required placeholder="예: (주)트립모두">
+                    <input type="text" id="org-name" name="org_name" autocomplete="organization" required placeholder="예: (주)트립모두">
                 </div>
                 <div class="form-group">
                     <label for="contact-name">담당자 성함</label>
-                    <input type="text" id="contact-name" required>
+                    <input type="text" id="contact-name" name="contact_name" autocomplete="name" required>
                 </div>
                 <div class="form-group">
                     <label for="phone">연락처</label>
-                    <input type="tel" id="phone" required placeholder="010-0000-0000">
+                    <input type="tel" id="phone" name="phone" autocomplete="tel" required placeholder="010-0000-0000">
                 </div>
                 <div class="form-group">
                     <label for="type">여행 유형</label>
-                    <select id="type">
+                    <select id="type" name="type">
                         <option value="public">공공기관 연수</option>
                         <option value="workshop">기업 워크샵</option>
                         <option value="association">협회 및 단체</option>
@@ -140,10 +181,19 @@
                     </select>
                 </div>
                 <div class="form-group">
-                    <label for="message">문의 내용</label>
-                    <textarea id="message" rows="5" placeholder="예상 인원, 날짜, 목적지 등 자유롭게 적어주세요."></textarea>
+                    <label for="message">문의 내용 (선택)</label>
+                    <textarea id="message" name="message" rows="5" placeholder="예상 인원, 날짜, 목적지를 알려주세요."></textarea>
                 </div>
-                <button type="submit" class="btn btn-primary" style="width: 100%">문의 접수하기</button>
+                <div id="inquiry-privacy" class="inquiry-privacy">
+                    <h3>문의 접수 시 개인정보 안내</h3>
+                    <p>(주)트립가자는 단체·기업명, 담당자 성함, 연락처, 여행 유형과 입력하신 문의 내용을 견적 상담 및 회신에 사용합니다. 온라인 문의는 EmailJS Pte. Ltd.의 미국 소재 서버를 통해 담당자에게 전달됩니다.</p>
+                    <p>온라인 전송을 원치 않으시면 위 대표번호로 상담하실 수 있습니다.</p>
+                    <a href="https://tripgaja.com/?mode=privacy">운영사 개인정보처리방침</a>
+                    <a href="https://www.emailjs.com/legal/privacy-policy/">EmailJS 개인정보 안내</a>
+                </div>
+                <button type="submit" class="btn btn-primary inquiry-submit" disabled>문의 접수하기</button>
+                <p class="inquiry-status" role="status"></p>
+                <noscript><p>온라인 문의를 이용하려면 자바스크립트를 켜거나 대표번호로 전화해 주세요.</p></noscript>
             </form>
         </div>
     </section>
@@ -164,7 +214,7 @@
                 <div class="footer-section">
                     <h4>Customer Center</h4>
                     <p style="font-size: 1.2rem; font-weight: 700; color: var(--text-light); margin-bottom: 5px;">
-                        1533-8054</p>
+                        <a class="footer-contact-link" href="tel:15338054">1533-8054</a></p>
                     <p>FAX: 02-997-5671</p>
                     <p>이메일: tripgaja@naver.com</p>
                     <p style="margin-top: 10px;">평일 10:00 ~ 17:00</p>
@@ -178,6 +228,7 @@
                 </div>
             </div>
             <div class="footer-bottom">
+                <p><a class="footer-contact-link" href="#inquiry-privacy">문의 개인정보 안내</a></p>
                 <p>&copy; 2025 TripModu. All rights reserved.</p>
                 <p style="font-size: 0.8rem; margin-top: 10px; opacity: 0.6; line-height: 1.4;">
                     (주)트립가자의 사전 서면 동의 없이 사이트(PC, 모바일, 앱)의 일체의 정보, 콘텐츠 및 UI 등을<br>
@@ -187,13 +238,8 @@
         </div>
     </footer>
 
-    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
-    <script type="text/javascript">
-        (function () {
-            emailjs.init("JlLa2Ll00FWlpH2hK");
-        })();
-    </script>
-    <script src="js/main.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script defer src="js/main.js?v=20261208"></script>
 </body>
 
 </html>

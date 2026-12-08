@@ -106,19 +106,19 @@ def main():
         print(f"📂 원격 작업 디렉토리: {target_base}")
         ensure_remote_dir_sftp(sftp, target_base)
 
-        # 1. 단일 핵심 파일 업로드 (index.html, sitemap.xml, robots.txt)
+        # 1. 공통 에셋 폴더 업로드 (media, css, js)
+        for asset_folder in ['media', 'css', 'js']:
+            asset_dir = os.path.join(ROOT_DIR, asset_folder)
+            if os.path.exists(asset_dir):
+                upload_directory_sftp(sftp, asset_dir, target_base)
+
+        # 2. 단일 핵심 파일 업로드 (index.html, sitemap.xml, robots.txt)
         key_files = ['index.html', 'sitemap.xml', 'robots.txt']
         for kf in key_files:
             local_path = os.path.join(ROOT_DIR, kf)
             if os.path.exists(local_path):
                 remote_path = posixpath.join(target_base, kf)
                 upload_file_sftp(sftp, local_path, remote_path)
-
-        # 2. 공통 에셋 폴더 업로드 (css, js)
-        for asset_folder in ['css', 'js']:
-            asset_dir = os.path.join(ROOT_DIR, asset_folder)
-            if os.path.exists(asset_dir):
-                upload_directory_sftp(sftp, asset_dir, target_base)
 
         # 3. data/ 폴더 업로드
         data_dir = os.path.join(ROOT_DIR, 'data')

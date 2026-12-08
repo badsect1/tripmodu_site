@@ -81,9 +81,9 @@ GitHub 저장소 > **Settings** > **Secrets and variables** > **Actions** 에서
 | Secret 이름 | 값 설명 | 예시 |
 |---|---|---|
 | `GEMINI_API_KEY` | Google Gemini API Key (필수) | `AQ.Ab8...` |
-| `FTP_SERVER` | 호스팅어 서버 IP (선택 배포용) | `145.79.25.99` |
-| `FTP_USERNAME` | 호스팅어 계정 ID (선택 배포용) | `u687833262` |
-| `FTP_PASSWORD` | 호스팅어 비밀번호 (선택 배포용) | `Mega9317!@` |
+| `FTP_SERVER` | 호스팅어 서버 IP (선택 배포용) | `your-hostinger-server.example` |
+| `FTP_USERNAME` | 호스팅어 계정 ID (선택 배포용) | `your-sftp-username` |
+| `FTP_PASSWORD` | 호스팅어 비밀번호 (선택 배포용) | `your-sftp-password` |
 
 ---
 
