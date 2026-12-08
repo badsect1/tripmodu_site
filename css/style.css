@@ -154,7 +154,7 @@ nav {
     isolation: isolate;
     min-height: 100vh;
     min-height: 100svh;
-    background: var(--primary-color) url('../media/hero-coast.webp') center / cover no-repeat;
+    background: var(--primary-color) url('../media/hero-amalfi.webp') center / cover no-repeat;
     display: grid;
     place-items: center;
     text-align: center;
@@ -345,27 +345,6 @@ nav {
 
 .inquiry .section-title {
     color: var(--text-light);
-}
-
-.inquiry-contact {
-    margin: 0 auto 2rem;
-    text-align: center;
-}
-
-.inquiry-phone {
-    display: inline-block;
-    padding: 9px 16px;
-    margin-bottom: 8px;
-    border: 1px solid #7dd3fc;
-    border-radius: 999px;
-    color: #bae6fd;
-    font-size: 1.05rem;
-    font-weight: 700;
-}
-
-.inquiry-contact p {
-    color: #cbd5e1;
-    font-size: 0.9rem;
 }
 
 .inquiry-form {
